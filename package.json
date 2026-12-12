@@ -1,0 +1,27 @@
+{
+  "name": "discord-music-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "deploy": "node deploy-commands.js",
+    "clear": "node clear-commands.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@discord-player/extractor": "^7.0.0",
+    "@snazzah/davey": "latest",
+    "discord-player": "^7.0.0",
+    "discord-player-youtubei": "latest",
+    "discord.js": "^14.16.0",
+    "dotenv": "^16.4.5",
+    "ffmpeg-static": "^5.2.0",
+    "mediaplex": "^1.0.0",
+    "opusscript": "latest",
+    "simple-ytdl-core": "latest",
+    "undici": "6.21.3",
+    "youtubei.js": "latest"
+  },
+  "overrides": {
+    "undici": "6.21.3"
+  }
+}
